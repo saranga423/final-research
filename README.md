@@ -20,27 +20,33 @@ Notifies farmers instantly through a mobile application
 Continuously improves accuracy using active learning and user feedback
 
 Core Components
+
 -- Pollination Readiness Intelligence
+
 Computer vision identifies flower stages (closed / open / ready)
 Gender detection distinguishes male vs female flowers
 ML models optimized for real-time inference
 
 -- IoT & Environmental Monitoring
+
 ESP32-based sensor nodes collect field data
 Weather-aware decision support improves timing accuracy
 MQTT/HTTP used for reliable data transmission
 
 -- Cloud & Backend Services
+
 FastAPI-based REST services for inference and data ingestion
 Central database for sensor, image, and prediction history
 Secure authentication and role-based access
 
 -- Mobile Application
+
 Flutter app for camera capture and live predictions
 Dashboard with analytics, alerts, and pollination windows
 Farmer feedback loop for model improvement
 
 2. Key Features
+
 Autonomous Navigation
 
 RTK-GPS enabled precision positioning (±2cm)
