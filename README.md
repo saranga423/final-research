@@ -104,7 +104,7 @@ This is a skeleton repository for the Smart Pollination Assistant project combin
 - references: Papers and datasheets
 - project-files: Posters, diagrams, and visuals
   
-#Tech Stack
+# Tech Stack
 
 | Layer     | Technologies                       |
 | --------- | ---------------------------------- |
@@ -116,7 +116,7 @@ This is a skeleton repository for the Smart Pollination Assistant project combin
 | Database  | Firebase                           |
 | Hardware  | Camera module, Rover/Robot         |
 
-#Setup & Installation
+# Setup & Installation
  Backend (FastAPI)
 
 cd backend
