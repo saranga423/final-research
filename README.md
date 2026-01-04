@@ -117,30 +117,35 @@ This is a skeleton repository for the Smart Pollination Assistant project combin
 | Hardware  | Camera module, Rover/Robot         |
 
 # Setup & Installation
- Backend (FastAPI)
 
+ Backend (FastAPI)
+ ```
 cd backend
 python -m venv venv
-source venv/bin/activate   # Windows: venv\Scripts\activate
+source venv/bin/activate
 pip install -r requirements.txt
 uvicorn app.main:app --reload
 
+```
 API runs at:
 
 http://localhost:8000
 
 ML Training
 
+```
 cd ml-training
 pip install -r requirements.txt
 python train_readiness.py
+```
 
 Flutter App
 
+```
 cd flutter-app
 flutter pub get
 flutter run
-
+```
 
 
 # flutter_app
