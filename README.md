@@ -1,21 +1,46 @@
 
 # final-research
 
-An advanced AI-powered autonomous drone system designed to revolutionize agricultural pollination for pumpkin farms in Sri Lanka and similar tropical regions. This system addresses critical challenges of manual pollination including labor intensity, timing precision, pollinator decline, and climate variability.
+An advanced AI-powered autonomous drone system designed to revolutionise agricultural pollination for pumpkin farms in Sri Lanka and similar tropical regions. This system addresses critical challenges of manual pollination, including labor intensity, timing precision, pollinator decline, and climate variability.
 
 1. Overview
 
-This project implements an intelligent autonomous drone system capable of identifying, navigating to, and pollinating pumpkin flowers with precision timing. The system uses computer vision, artificial intelligence, and precision agriculture techniques to achieve up to 15% yield improvement over manual pollination methods.
-Problem Statement
-Pumpkin cultivation faces several critical challenges:
+The Smart Pollination Assistant is an AI-driven precision agriculture system designed to solve one of the most critical challenges in pumpkin farming: accurate and timely pollination.
 
-Short receptivity window: Flowers are receptive for only 4-6 hours
-Labor intensity: Manual pollination is time-consuming and error-prone
-Pollinator decline: Natural bee populations are declining globally
-Climate variability: Unpredictable weather affects pollination timing
-Scalability: Manual methods don't scale for large farms
+Pumpkin pollination is highly time-sensitive—female flowers are receptive for only 2–4 hours in the early morning. Current practices rely on manual visual inspection, which is labor-intensive, error-prone, and often leads to missed pollination windows and yield loss.
 
-1. Key Features
+This project introduces an end-to-end intelligent solution that combines computer vision, IoT sensing, mobile applications, and cloud services to detect flower readiness in real time and guide farmers toward optimal pollination decisions.
+
+What This System Does
+
+Detects pumpkin flower gender and pollination readiness using AI (YOLO + CNN)
+Monitors environmental conditions via IoT sensors (temperature, humidity, light, soil moisture)
+Processes data in real time through a cloud-based backend
+Notifies farmers instantly through a mobile application
+Continuously improves accuracy using active learning and user feedback
+
+Core Components
+-- Pollination Readiness Intelligence
+Computer vision identifies flower stages (closed / open / ready)
+Gender detection distinguishes male vs female flowers
+ML models optimized for real-time inference
+
+-- IoT & Environmental Monitoring
+ESP32-based sensor nodes collect field data
+Weather-aware decision support improves timing accuracy
+MQTT/HTTP used for reliable data transmission
+
+-- Cloud & Backend Services
+FastAPI-based REST services for inference and data ingestion
+Central database for sensor, image, and prediction history
+Secure authentication and role-based access
+
+-- Mobile Application
+Flutter app for camera capture and live predictions
+Dashboard with analytics, alerts, and pollination windows
+Farmer feedback loop for model improvement
+
+2. Key Features
 Autonomous Navigation
 
 RTK-GPS enabled precision positioning (±2cm)
@@ -38,7 +63,6 @@ Two pollination methods:
 
 Brush-based: Servo-controlled mechanical arm with soft bristles
 Contactless: Charged particle or soap bubble delivery
-
 
 Real-time mechanism adjustment
 Pollen level monitoring
@@ -75,15 +99,13 @@ This is a skeleton repository for the Smart Pollination Assistant project combin
 - references: Papers and datasheets
 - project-files: Posters, diagrams, and visuals
 # flutter_app
-A new Flutter project.
-## Getting Started
-This project is a starting point for a Flutter application.
 
-A few resources to get you started if this is your first Flutter project:
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+# architectture diagram
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+![diagram](https://github.com/user-attachments/assets/b966360c-0ba0-4a9b-811e-1ee9b856e896)
+
+
+
+
+
