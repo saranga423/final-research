@@ -90,7 +90,6 @@ Mission planning interface
 Emergency controls
 Post-flight analytics and reporting
 
-
 # Smart Pollination Assistant for Pumpkin Farming
 This is a skeleton repository for the Smart Pollination Assistant project combining IoT, Flutter, and backend development. 
 
@@ -104,10 +103,52 @@ This is a skeleton repository for the Smart Pollination Assistant project combin
 - docs: Research documentation
 - references: Papers and datasheets
 - project-files: Posters, diagrams, and visuals
+  
+#Tech Stack
+
+| Layer     | Technologies                       |
+| --------- | ---------------------------------- |
+| AI / ML   | YOLO, CNN, PyTorch                 |
+| Backend   | FastAPI, Python                    |
+| IoT       | ESP32, DHT22, BH1750, Soil Sensors |
+| Mobile    | Flutter                            |
+| Messaging | MQTT                               |
+| Database  | Firebase                           |
+| Hardware  | Camera module, Rover/Robot         |
+
+#Setup & Installation
+ Backend (FastAPI)
+
+cd backend
+python -m venv venv
+source venv/bin/activate   # Windows: venv\Scripts\activate
+pip install -r requirements.txt
+uvicorn app.main:app --reload
+
+API runs at:
+
+http://localhost:8000
+
+ML Training
+
+cd ml-training
+pip install -r requirements.txt
+python train_readiness.py
+
+Flutter App
+
+cd flutter-app
+flutter pub get
+flutter run
+
+
+
 # flutter_app
 
 
-# architectture diagram
+
+
+# architecture diagram
 
 ![diagram](https://github.com/user-attachments/assets/b966360c-0ba0-4a9b-811e-1ee9b856e896)
 
